@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206987277658",
+    "project_id": "gift-genius-ai-72e44",
+    "storage_bucket": "gift-genius-ai-72e44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206987277658:android:ab840022f6870c32abaf63",
+        "android_client_info": {
+          "package_name": "com.aistudio.giftgenius.rkwqz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQn7qp-X6HxQk_2oRJIdTPEjhIWIqvss4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GiftGenius",
+  "description": "AI-powered gift finder and assistant for any relationship, occasion, or budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
